@@ -1,0 +1,4 @@
+pitch_type,game_pk,at_bat_number,pitch_number,balls,strikes,type,zone,plate_x,plate_z,sz_top,sz_bot,hc_x,description,game_date,game_year
+FF,900010,1,1,4,0,B,5,1.50,2.50,3.50,1.77,120.0,ball,2026-06-15,2026
+,900010,1,2,1,0,B,,0.25,,,,,automatic_ball,2026-06-15,2026
+FF,900010,1,1,0,3,Z,10,0.0,14.0,3.50,1.77,,called_strike,2026-06-15,2025
