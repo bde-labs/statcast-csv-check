@@ -1,0 +1,12 @@
+samples/bad-mixed-errors.csv:1 keys-and-ranges error: balls='4' must be an integer from 0 to 3
+samples/bad-mixed-errors.csv:1 play-fields error: hit coordinate(s) hc_x filled when type='B' (expected X)
+samples/bad-mixed-errors.csv:1 zone-plane error: zone 5 has abs(plate_x)=1.50 exceeding 0.9 feet
+samples/bad-mixed-errors.csv:2 play-fields error: automatic_ball row has filled plate_x='0.25'
+samples/bad-mixed-errors.csv:3 keys-and-ranges error: duplicate pitch key (900010, 1, 1) first seen at row 1
+samples/bad-mixed-errors.csv:3 keys-and-ranges error: strikes='3' must be an integer from 0 to 2
+samples/bad-mixed-errors.csv:3 keys-and-ranges error: type='Z' must be B, S, or X
+samples/bad-mixed-errors.csv:3 keys-and-ranges error: zone='10' must be 1 to 9 or 11 to 14
+samples/bad-mixed-errors.csv:3 keys-and-ranges error: game_year=2025 does not match game_date year 2026
+samples/bad-mixed-errors.csv:3 keys-and-ranges warning: plate_z=14.0 is outside plausible range -2 to 12 feet
+samples/bad-mixed-errors.csv:0 play-fields info: found 1 automatic_ball row(s) (excluded from tracked pitch count)
+summary samples/bad-mixed-errors.csv: rows=3 tracked=2 automatic_ball=1 layout=statcast-search-subset zone_plane=insufficient-rows seasons=2025,2026 errors=9 warnings=1 infos=1
