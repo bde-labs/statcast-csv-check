@@ -1,0 +1,2 @@
+samples/good-2025.csv:0 columns info: UTF-8 BOM stripped from header
+summary samples/good-2025.csv: rows=21 tracked=21 automatic_ball=0 layout=statcast-search-119 zone_plane=operator-pre-2026 seasons=2025 errors=0 warnings=0 infos=1

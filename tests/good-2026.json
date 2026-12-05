@@ -1,0 +1,47 @@
+{
+  "files": [
+    {
+      "file": "samples/good-2026.csv",
+      "bom": true,
+      "layout": "statcast-search-119",
+      "row_count": 22,
+      "tracked_pitches": 21,
+      "automatic_ball_rows": 1,
+      "zone_plane": "abs-2026",
+      "seasons": [
+        2026
+      ],
+      "counts": {
+        "error": 0,
+        "warning": 0,
+        "info": 2
+      },
+      "undocumented_columns_present": [
+        "vz0",
+        "hit_distance_sc",
+        "release_spin_rate",
+        "post_fld_score",
+        "bat_speed",
+        "swing_length",
+        "estimated_slg_using_speedangle",
+        "delta_pitcher_run_exp",
+        "miss_distance"
+      ],
+      "findings": [
+        {
+          "row": 0,
+          "check": "columns",
+          "severity": "info",
+          "message": "UTF-8 BOM stripped from header"
+        },
+        {
+          "row": 0,
+          "check": "play-fields",
+          "severity": "info",
+          "message": "found 1 automatic_ball row(s) (excluded from tracked pitch count)"
+        }
+      ]
+    }
+  ],
+  "exit_code": 0
+}

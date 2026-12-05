@@ -1,0 +1,1 @@
+samples/bad-missing-header.csv: missing required column(s): pitch_type
